@@ -12,8 +12,8 @@
 
 	<ItemGroup>
 		<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
-		<PackageReference Include="H.Necessaire" Version="4.0.0" />
-		<PackageReference Include="H.Necessaire.Serialization" Version="4.0.0" />
+		<PackageReference Include="H.Necessaire" Version="4.0.9" />
+		<PackageReference Include="H.Necessaire.Serialization" Version="4.0.9" />
 	</ItemGroup>
 
 	<ItemGroup>
