@@ -19,7 +19,7 @@
     <dependencies>
       <dependency id="H.Necessaire.MQ" version="0.1.1" />
       <dependency id="H.Necessaire.MQ.Agent.Abstractions" version="0.1.1" />
-      <dependency id="H.Necessaire.Runtime.Integration.AspNetCore" version="4.0.9" />
+      <dependency id="H.Necessaire.Runtime.Integration.AspNetCore" version="4.1.1" />
     </dependencies>
   </metadata>
   <files>

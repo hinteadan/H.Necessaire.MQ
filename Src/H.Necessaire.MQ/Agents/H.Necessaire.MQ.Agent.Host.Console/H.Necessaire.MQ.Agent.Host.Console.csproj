@@ -12,7 +12,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="H.Necessaire.Runtime.CLI" Version="4.0.9" />
+		<PackageReference Include="H.Necessaire.Runtime.CLI" Version="4.1.1" />
 	</ItemGroup>
 
 	<ItemGroup>
