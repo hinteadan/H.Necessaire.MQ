@@ -11,11 +11,11 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="H.Necessaire" Version="4.1.3" />
-		<PackageReference Include="H.Necessaire.Dapper" Version="4.1.3" />
-		<PackageReference Include="H.Necessaire.Runtime" Version="4.1.3" />
-		<PackageReference Include="H.Necessaire.Runtime.SqlServer" Version="4.1.3" />
-		<PackageReference Include="H.Necessaire.Serialization" Version="4.1.3" />
+		<PackageReference Include="H.Necessaire" Version="4.1.4" />
+		<PackageReference Include="H.Necessaire.Dapper" Version="4.1.4" />
+		<PackageReference Include="H.Necessaire.Runtime" Version="4.1.4" />
+		<PackageReference Include="H.Necessaire.Runtime.SqlServer" Version="4.1.4" />
+		<PackageReference Include="H.Necessaire.Serialization" Version="4.1.4" />
 	</ItemGroup>
 
 	<ItemGroup>
