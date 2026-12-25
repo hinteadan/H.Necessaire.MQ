@@ -5,7 +5,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="H.Necessaire" Version="4.1.4" />
+		<PackageReference Include="H.Necessaire" Version="4.1.5" />
 		<PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
 		<PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.13.0" />
 		<PackageReference Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.13.0" />
